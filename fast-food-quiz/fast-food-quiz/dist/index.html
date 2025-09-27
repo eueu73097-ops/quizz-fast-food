@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Fast food quiz</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div id="feedback"></div>
+
+<div id="perguntaContainer">
+  <h1 id="question"></h1>
+  <ul id="opcoes">
+    <li><button class="opcao" data-letra="A"></button></li>
+    <li><button class="opcao" data-letra="B"></button></li>
+    <li><button class="opcao" data-letra="C"></button></li>
+    <li><button class="opcao" data-letra="D"></button></li>
+  </ul>
+</div>
+
+<div id="pontuacao">
+  <h2>Pontos: <span id="pontos">0</span></h2>
+</div>
+
+<div id="reiniciar" style="display:none;">
+  <button id="btnReiniciar">Reiniciar Jogo</button>
+</div>
+
+<table id="tabelaPontuacao" style="display:none; margin: 20px auto; width: 80%; border-collapse: collapse;">
+  <thead>
+    <tr id="tabelaTitulo" style="display:none;">
+      <th>Posição</th>
+      <th>Jogador</th>
+      <th>Tempo</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+<div id="feedback"></div>
+
+<div id="reiniciar" style="display:none;">
+  <button id="btnReiniciar">Reiniciar Jogo</button>
+</div>
+
+<table id="tabelaPontuacao" style="display:none; margin: 20px auto; width: 80%; border-collapse: collapse;">
+  <thead>
+    <tr id="tabelaTitulo" style="display:none;">
+      <th>Posição</th>
+      <th>Jogador</th>
+      <th>Tempo</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
